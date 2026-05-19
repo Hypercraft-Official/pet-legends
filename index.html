@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Simulator - Heaven Edition</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js"
+            }
+        }
+    </script>
+</head>
+<body>
+    <div id="game-container"></div>
+    
+    <div id="ui-layer">
+        <!-- Statystyki -->
+        <div id="top-bar">
+            <div class="stat-box coin-box"><span class="icon">💰</span> <span id="coin-count">0</span></div>
+            <div class="stat-box gem-box"><span class="icon">💎</span> <span id="gem-count">0</span></div>
+            <div class="stat-box power-box"><span class="icon">⚔️</span> <span id="power-count">1.0x</span></div>
+        </div>
+        
+        <!-- Pasek XP i Poziom -->
+        <div id="xp-container">
+            <div id="level-badge">1</div>
+            <div id="xp-bar-bg"><div id="xp-bar-fill"></div></div>
+        </div>
+
+        <!-- Celownik -->
+        <div id="crosshair"></div>
+
+        <!-- Menu Światów -->
+        <div id="world-menu" class="glass-panel">
+            <h3>🌍 Teleport</h3>
+            <button class="world-btn" data-world="Spawn Hub">Spawn Hub (Lvl 1)</button>
+            <button class="world-btn" data-world="Forest">Magiczny Las (Lvl 5)</button>
+            <button class="world-btn" data-world="Desert">Pustynia (Lvl 10)</button>
+            <button class="world-btn" data-world="Snow">Śnieżna Kraina (Lvl 15)</button>
+            <button class="world-btn" data-world="Space">Kosmos (Lvl 25)</button>
+        </div>
+
+        <!-- Sklep z Jajkami -->
+        <div id="egg-shop" class="glass-panel">
+            <h3>🥚 Kup Jajko</h3>
+            <button id="buy-egg-btn">Otwórz (100 💰)</button>
+        </div>
+
+        <!-- Efekty wizualne -->
+        <div id="white-flash"></div>
+        
+        <div id="egg-cinematic" class="hidden">
+            <h1 id="egg-reveal-text">Wykluwanie...</h1>
+        </div>
+    </div>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
